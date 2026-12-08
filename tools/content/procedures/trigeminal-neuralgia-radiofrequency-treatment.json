@@ -1,0 +1,134 @@
+{
+  "slug": "trigeminal-neuralgia-radiofrequency-treatment",
+  "name": "Trigeminal Neuralgia Radiofrequency Treatment",
+  "parent": "radiofrequency-ablations",
+  "title": "Trigeminal Neuralgia RF Treatment in Hyderabad | Halcyon",
+  "meta_description": "Radiofrequency treatment for trigeminal neuralgia at Halcyon, Kukatpally, Hyderabad, when medicines no longer control facial pain. Image-guided, no open surgery.",
+  "h1": "Radiofrequency treatment for trigeminal neuralgia",
+  "summary": "Radiofrequency treatment for trigeminal neuralgia uses a precise current, delivered through a fine needle under image guidance, to interrupt the nerve fibres carrying the facial pain. At Halcyon in Kukatpally, Hyderabad, it is considered when medicines no longer control the pain or cause side effects that cannot be tolerated, and it avoids open surgery.",
+  "quick_facts": [
+    {
+      "label": "Treats",
+      "value": "Trigeminal neuralgia not controlled by medicines"
+    },
+    {
+      "label": "Target",
+      "value": "The affected trigeminal nerve branch"
+    },
+    {
+      "label": "Guidance",
+      "value": "Image-guided"
+    },
+    {
+      "label": "Open surgery",
+      "value": "None"
+    },
+    {
+      "label": "Hospital stay",
+      "value": "Usually day care"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "When radiofrequency is considered for trigeminal neuralgia",
+      "paragraphs": [
+        "Medicines, usually an anticonvulsant prescribed and adjusted by your doctor, are the standard first treatment for trigeminal neuralgia and work well for many people. Over time, some find the medicines stop controlling the attacks or cause side effects such as drowsiness or unsteadiness that they cannot live with.",
+        "At that point the options include brain surgery to move a blood vessel off the nerve (microvascular decompression), focused radiation, or a percutaneous procedure such as radiofrequency treatment. The European Academy of Neurology guideline sets out these options; radiofrequency is often chosen by people who are not fit for, or do not want, open surgery."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "How radiofrequency treatment works",
+      "paragraphs": [
+        "Under image guidance, a fine needle is placed to reach the affected branch of the trigeminal nerve, or the point where the branches meet, depending on which part of the face is involved. Gentle test stimulation confirms that the needle is at the part of the nerve producing your pain before any treatment is given.",
+        "A controlled radiofrequency current then interrupts the fibres carrying the pain. In some cases, pulsed radiofrequency, which does not destroy the nerve, is considered instead. The consultant explains beforehand which is planned, how comfort is managed during the procedure, and what to expect."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "What the research shows",
+      "paragraphs": [
+        "Large case series of percutaneous radiofrequency treatment, including one following 1,600 patients over 25 years, report immediate pain relief in most people. Pain can return over the years, and when it does, the procedure can often be repeated. Some numbness in the treated area of the face is an expected trade-off for many patients."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "The procedure, step by step",
+      "paragraphs": [],
+      "bullets": [
+        "Consultation and examination to confirm the diagnosis and the branch involved, with your MRI and medicine history.",
+        "A discussion of the options, the expected benefit and the likely numbness, so you can decide.",
+        "On the treatment day, the skin is numbed; the consultant explains how comfort is managed throughout.",
+        "Under image guidance, the needle is positioned and its position is confirmed with test stimulation.",
+        "A controlled radiofrequency current is applied to the affected part of the nerve.",
+        "You rest, receive aftercare advice and a review date, and usually go home the same day."
+      ]
+    },
+    {
+      "h2": "After the procedure",
+      "paragraphs": [
+        "Many people notice relief from the attacks soon after the procedure. Do not stop or change your medicines on your own; any reduction is planned with your doctor once the effect is clear.",
+        "Numbness or a changed feeling in the treated part of the face is common and is discussed with you beforehand. Protect the eye if the forehead branch was treated, and follow the eye-care advice you are given."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Safety and side effects",
+      "paragraphs": [
+        "Expected effects include facial numbness in the treated area. Less common effects include weakness of the chewing muscles, reduced sensation on the surface of the eye, which needs care to protect the eye, and, rarely, a persistent unpleasant numbness. Serious complications are rare.",
+        "Tell the team about blood thinners when you book, and do not stop any medicine on your own. Seek urgent care for fever, severe headache, eye pain or redness, or changes in vision."
+      ],
+      "bullets": []
+    }
+  ],
+  "conditions": [
+    "trigeminal-neuralgia-treatment"
+  ],
+  "related": [
+    "pulsed-radiofrequency-treatment",
+    "radiofrequency-ablations",
+    "non-surgical-nerve-hydrodissection-nerve-blocks"
+  ],
+  "faqs": [
+    {
+      "q": "When should I consider radiofrequency for trigeminal neuralgia?",
+      "a": "When medicines prescribed for trigeminal neuralgia no longer control the attacks, or cause side effects you cannot tolerate. The consultant will go through all the options with you, including surgical ones, so the choice fits your health and wishes."
+    },
+    {
+      "q": "Will my face be numb after trigeminal radiofrequency?",
+      "a": "Some numbness or altered feeling in the treated area is common and expected; for many people it is a reasonable trade-off for relief from the attacks. The consultant explains this in detail before you decide."
+    },
+    {
+      "q": "Can trigeminal neuralgia come back after radiofrequency?",
+      "a": "It can, sometimes after several years. If it does, the procedure can often be repeated, or another option can be considered."
+    },
+    {
+      "q": "Can I stop my medicines after the procedure?",
+      "a": "Not on your own. Once the effect of the treatment is clear, any reduction is planned gradually with your doctor."
+    }
+  ],
+  "references": [
+    {
+      "text": "Bendtsen L, Zakrzewska JM, Abbott J, et al. European Academy of Neurology guideline on trigeminal neuralgia. Eur J Neurol. 2019;26(6):831-849."
+    },
+    {
+      "text": "Kanpolat Y, Savas A, Bekar A, Berk C. Percutaneous controlled radiofrequency trigeminal rhizotomy for the treatment of idiopathic trigeminal neuralgia: 25-year experience with 1,600 patients. Neurosurgery. 2001;48(3):524-532."
+    }
+  ],
+  "schema": {
+    "alternate_names": [
+      "Trigeminal radiofrequency rhizotomy",
+      "Radiofrequency for trigeminal neuralgia",
+      "Percutaneous radiofrequency trigeminal rhizotomy",
+      "Trigeminal RF"
+    ],
+    "procedure_type": "Percutaneous",
+    "body_locations": [
+      "Face",
+      "Trigeminal nerve"
+    ],
+    "how_performed": "Under image guidance, a needle is placed at the affected part of the trigeminal nerve, its position is confirmed by test stimulation, and a controlled radiofrequency current interrupts the fibres carrying the pain.",
+    "preparation": "Bring your MRI report and a list of the medicines tried, with doses; tell the team about blood thinners, and do not stop or change any medicine on your own.",
+    "followup": "A review date is given, eye-care advice is provided where needed, and any reduction in medicines is planned with your doctor."
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "lumbar-facet-radiofrequency-ablation",
+  "name": "Lumbar Facet Radiofrequency Ablation",
+  "parent": "radiofrequency-ablations",
+  "title": "Lumbar Facet Radiofrequency Ablation in Hyderabad | Halcyon",
+  "meta_description": "Lumbar facet radiofrequency ablation for chronic low back pain at Halcyon, Kukatpally, Hyderabad. Medial branch block first, then image-guided RF as day care.",
+  "h1": "Lumbar facet radiofrequency ablation for low back pain",
+  "summary": "Lumbar facet radiofrequency ablation treats long-standing low back pain coming from the facet joints of the spine by interrupting the medial branch nerves that carry their pain. At Halcyon in Kukatpally, Hyderabad, it is done only after medial branch blocks confirm the facet joints as the source, under local anaesthetic as day care.",
+  "quick_facts": [
+    {
+      "label": "Treats",
+      "value": "Chronic low back pain from facet joints"
+    },
+    {
+      "label": "Target",
+      "value": "Lumbar medial branch nerves"
+    },
+    {
+      "label": "First step",
+      "value": "Diagnostic medial branch block"
+    },
+    {
+      "label": "Anaesthesia",
+      "value": "Local anaesthetic; you stay awake"
+    },
+    {
+      "label": "Hospital stay",
+      "value": "Day care, home the same day"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What are the facet joints?",
+      "paragraphs": [
+        "The facet joints are small paired joints at the back of each level of the spine. Like other joints, they can wear and become a source of long-standing low back pain, often an ache across the lower back that is worse on standing, twisting or leaning back, and sometimes felt in the buttock or upper thigh.",
+        "Each facet joint is supplied by small medial branch nerves. These carry the joint's pain signal and are the target of radiofrequency ablation."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "How lumbar facet radiofrequency ablation works",
+      "paragraphs": [
+        "Under image guidance, a fine probe is placed alongside each medial branch nerve supplying the painful joints. A controlled radiofrequency current interrupts the nerve's ability to send pain signals. The medial branches carry sensation from the joint and supply small back muscles; the nerves to the legs are not treated."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Why medial branch blocks come first",
+      "paragraphs": [
+        "Back pain has many possible sources, and scans often show facet wear in people without pain. So the source is tested directly: local anaesthetic is placed on the medial branches, and if your usual back pain clearly eases for some hours, the facet joints are carrying it. International consensus guidelines on facet joint pain recommend diagnostic blocks before radiofrequency for this reason."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Who it suits, and who it does not",
+      "paragraphs": [
+        "It suits people with low back pain lasting three months or more, mainly in the back rather than down the leg, whose medial branch block gave clear relief and who have not improved with medicines and exercise-based physiotherapy.",
+        "It is not the treatment for sciatica from a slipped disc pressing on a nerve root, which is assessed and treated differently. Red-flag symptoms, an active infection, some bleeding problems or poorly controlled medical conditions also need to be addressed first."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "The procedure, step by step",
+      "paragraphs": [],
+      "bullets": [
+        "Consultation, examination and diagnostic ultrasound, read with any X-ray or MRI you bring.",
+        "A diagnostic medial branch block to confirm the source.",
+        "On the treatment day, the skin is numbed with local anaesthetic; you stay awake.",
+        "Under image guidance, the needle is positioned beside each medial branch nerve and its position is checked.",
+        "A controlled radiofrequency current is applied, one nerve at a time.",
+        "You rest briefly, receive aftercare advice and a review date, and go home the same day."
+      ]
+    },
+    {
+      "h2": "Recovery and aftercare",
+      "paragraphs": [
+        "Most people walk out and manage light activity the same day. Soreness or a temporary flare of back pain for a week or two is common before the benefit becomes clear. An exercise programme afterwards helps keep the gains. Relief often lasts many months; the nerves can regrow, and the procedure can be repeated if needed."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Safety and side effects",
+      "paragraphs": [
+        "Usual effects are soreness and bruising at the needle sites. Less often there can be temporary nerve irritation, a burning sensation in the skin of the back, or, rarely, infection or bleeding. Image guidance is used to place each needle precisely.",
+        "Tell the team about blood thinners or diabetes when you book, and do not stop any medicine on your own. Seek urgent care for fever, new leg weakness, numbness in the saddle area, or loss of bladder or bowel control."
+      ],
+      "bullets": []
+    }
+  ],
+  "conditions": [
+    "low-back-pain-treatment"
+  ],
+  "related": [
+    "sacroiliac-joint-radiofrequency-ablation",
+    "non-surgical-nerve-hydrodissection-nerve-blocks",
+    "radiofrequency-ablations"
+  ],
+  "faqs": [
+    {
+      "q": "What is a medial branch block?",
+      "a": "It is a test injection of local anaesthetic placed on the small medial branch nerves that supply the facet joints. If your usual back pain clearly eases for some hours, the facet joints are carrying it and radiofrequency ablation is likely to help."
+    },
+    {
+      "q": "Does lumbar facet radiofrequency help sciatica?",
+      "a": "Not usually. It treats pain from the facet joints, felt mainly in the back. Sciatica from a disc pressing on a nerve root is assessed and treated differently, for example with a targeted nerve root injection or pulsed radiofrequency."
+    },
+    {
+      "q": "How long does facet joint radiofrequency last?",
+      "a": "It varies. Relief often lasts many months, and because the medial branch nerves can regrow, the procedure can usually be repeated if the pain returns, after the consultant reviews you."
+    },
+    {
+      "q": "Is lumbar facet radiofrequency safe?",
+      "a": "It is generally well tolerated. Soreness for a few days is common; less often there is temporary nerve irritation and rarely infection or bleeding. The nerves to the legs are not treated."
+    }
+  ],
+  "references": [
+    {
+      "text": "Cohen SP, Bhaskar A, Bhatia A, et al. Consensus practice guidelines on interventions for lumbar facet joint pain from a multispecialty, international working group. Reg Anesth Pain Med. 2020;45(6):424-467."
+    }
+  ],
+  "schema": {
+    "alternate_names": [
+      "Lumbar facet RFA",
+      "Lumbar medial branch radiofrequency",
+      "Facet joint denervation",
+      "Lumbar radiofrequency neurotomy"
+    ],
+    "procedure_type": "Percutaneous",
+    "body_locations": [
+      "Lower back",
+      "Lumbar spine"
+    ],
+    "how_performed": "Under image guidance and local anaesthetic, a radiofrequency probe is placed beside each lumbar medial branch nerve confirmed by diagnostic blocks, and a controlled current interrupts its pain signal.",
+    "preparation": "Diagnostic medial branch blocks must first confirm the facet joints as the source; bring recent MRI or X-ray reports and a medicine list, and tell the team about blood thinners without stopping them on your own.",
+    "followup": "You go home the same day with aftercare advice, an exercise programme and a review date."
+  }
+}

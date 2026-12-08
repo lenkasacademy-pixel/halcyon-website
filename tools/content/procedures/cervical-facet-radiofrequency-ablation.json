@@ -1,0 +1,131 @@
+{
+  "slug": "cervical-facet-radiofrequency-ablation",
+  "name": "Cervical Facet Radiofrequency Ablation",
+  "parent": "radiofrequency-ablations",
+  "title": "Cervical Facet RFA for Neck Pain in Hyderabad | Halcyon",
+  "meta_description": "Cervical facet radiofrequency ablation for chronic neck pain at Halcyon, Kukatpally, Hyderabad. Medial branch block first, then image-guided RF as day care.",
+  "h1": "Cervical facet radiofrequency ablation for neck pain",
+  "summary": "Cervical facet radiofrequency ablation treats long-standing neck pain coming from the facet joints of the neck by interrupting the medial branch nerves that carry their pain. At Halcyon in Kukatpally, Hyderabad, it is done only after a medial branch block confirms the source, under local anaesthetic as day care.",
+  "quick_facts": [
+    {
+      "label": "Treats",
+      "value": "Chronic neck pain from facet joints"
+    },
+    {
+      "label": "Target",
+      "value": "Cervical medial branch nerves"
+    },
+    {
+      "label": "First step",
+      "value": "Diagnostic medial branch block"
+    },
+    {
+      "label": "Anaesthesia",
+      "value": "Local anaesthetic; you stay awake"
+    },
+    {
+      "label": "Hospital stay",
+      "value": "Day care, home the same day"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What is cervical facet joint pain?",
+      "paragraphs": [
+        "The facet joints are small paired joints at the back of the neck. Wear in these joints, common in cervical spondylosis, or strain after a whiplash-type injury can cause long-standing neck pain, often on one side, that may spread to the shoulder blade or the back of the head and is worse on turning or looking up.",
+        "Each facet joint is supplied by small medial branch nerves, which carry its pain signal and are the target of radiofrequency treatment."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "How cervical facet radiofrequency ablation works",
+      "paragraphs": [
+        "Under image guidance, a fine probe is placed alongside the medial branch nerves supplying the painful joints, and a controlled radiofrequency current interrupts their pain signal. The nerves to the arms are not treated.",
+        "In a placebo-controlled trial published in the New England Journal of Medicine, people with neck pain from the facet joints who had radiofrequency neurotomy had much longer relief than those who had a sham procedure. International consensus guidelines published in 2022 support its use in carefully selected patients."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Who it suits, and who it does not",
+      "paragraphs": [
+        "It suits people with neck pain lasting three months or more, felt mainly in the neck rather than down the arm, whose medial branch block gave clear relief and who have not improved with medicines and physiotherapy.",
+        "Arm pain, tingling or weakness from a nerve root pressed by a disc or bone spur is assessed and treated differently. Red-flag symptoms, an active infection, some bleeding problems or poorly controlled medical conditions need to be addressed first."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "The procedure, step by step",
+      "paragraphs": [],
+      "bullets": [
+        "Consultation, examination and diagnostic ultrasound, read with any X-ray or MRI you bring.",
+        "A diagnostic cervical medial branch block to confirm the source.",
+        "On the treatment day, the skin is numbed with local anaesthetic; you stay awake.",
+        "Under image guidance, the needle is positioned beside each medial branch nerve and its position is checked.",
+        "A controlled radiofrequency current is applied, one nerve at a time.",
+        "You rest briefly, receive aftercare advice and a review date, and go home the same day."
+      ]
+    },
+    {
+      "h2": "Recovery and aftercare",
+      "paragraphs": [
+        "Most people go home within a few hours. Soreness, or a temporary flare of neck pain for a week or two, is common before the benefit becomes clear. Gentle neck exercises afterwards help keep the gains. Relief can last many months; the nerves can regrow, and the procedure can be repeated if needed."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Safety and side effects",
+      "paragraphs": [
+        "Usual effects are soreness and bruising at the needle sites and, sometimes, a patch of numbness or altered sensation on the skin of the neck or back of the head. Less often there can be temporary unsteadiness or nerve irritation and, rarely, infection or bleeding.",
+        "Tell the team about blood thinners or diabetes when you book, and do not stop any medicine on your own. Seek urgent care for fever, new arm weakness, severe headache or difficulty walking."
+      ],
+      "bullets": []
+    }
+  ],
+  "conditions": [
+    "neck-pain-treatment",
+    "cervical-spondylosis-treatment"
+  ],
+  "related": [
+    "pulsed-radiofrequency-treatment",
+    "non-surgical-nerve-hydrodissection-nerve-blocks",
+    "radiofrequency-ablations"
+  ],
+  "faqs": [
+    {
+      "q": "What is a cervical medial branch block?",
+      "a": "It is a test injection of local anaesthetic on the small nerves that supply the facet joints of the neck. If your usual neck pain clearly eases for some hours, those joints are carrying it and radiofrequency ablation is likely to help."
+    },
+    {
+      "q": "Can cervical facet radiofrequency help cervical spondylosis?",
+      "a": "It can, when the worn facet joints are proved by a medial branch block to be what hurts. Cervical spondylosis can also cause arm pain from a pressed nerve root, and that is treated differently."
+    },
+    {
+      "q": "Will I be able to move my neck normally afterwards?",
+      "a": "Yes. The treatment does not stiffen the neck. You go home the same day, and gentle movement and exercises are encouraged once the initial soreness settles."
+    }
+  ],
+  "references": [
+    {
+      "text": "Lord SM, Barnsley L, Wallis BJ, McDonald GJ, Bogduk N. Percutaneous radio-frequency neurotomy for chronic cervical zygapophyseal-joint pain. N Engl J Med. 1996;335(23):1721-1726."
+    },
+    {
+      "text": "Hurley RW, Adams MCB, Barad M, et al. Consensus practice guidelines on interventions for cervical spine (facet) joint pain from a multispecialty international working group. Reg Anesth Pain Med. 2022;47(1):3-59."
+    }
+  ],
+  "schema": {
+    "alternate_names": [
+      "Cervical facet RFA",
+      "Cervical medial branch radiofrequency",
+      "Neck radiofrequency ablation",
+      "Cervical radiofrequency neurotomy"
+    ],
+    "procedure_type": "Percutaneous",
+    "body_locations": [
+      "Neck",
+      "Cervical spine"
+    ],
+    "how_performed": "Under image guidance and local anaesthetic, a radiofrequency probe is placed beside each cervical medial branch nerve confirmed by a diagnostic block, and a controlled current interrupts its pain signal.",
+    "preparation": "A diagnostic medial branch block must first confirm the facet joints as the source; bring recent MRI or X-ray reports and a medicine list, and tell the team about blood thinners without stopping them on your own.",
+    "followup": "You go home the same day with aftercare advice, neck exercises and a review date."
+  }
+}

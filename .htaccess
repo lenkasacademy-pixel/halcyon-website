@@ -34,7 +34,7 @@ RedirectMatch 301 "^/Halcyon\-Privacy\.html$" "https://halcyonpainfree.com/priva
 RedirectMatch 301 "^/Halcyon\-Treatments\.html$" "https://halcyonpainfree.com/services/"
 RedirectMatch 301 "^/best\-pain\-management\-center\-in\-hyderabad/?$" "https://halcyonpainfree.com/"
 RedirectMatch 301 "^/book\-an\-appointment/?$" "https://halcyonpainfree.com/contact/"
-RedirectMatch 301 "^/break\-through\-pain\-with\-cooled\-radiofrequency/?$" "https://halcyonpainfree.com/radiofrequency-ablations/"
+RedirectMatch 301 "^/break\-through\-pain\-with\-cooled\-radiofrequency/?$" "https://halcyonpainfree.com/coolief-cooled-radiofrequency-ablation-hyderabad/"
 RedirectMatch 301 "^/dashboard/?$" "https://halcyonpainfree.com/"
 RedirectMatch 301 "^/elementor\-991776/?$" "https://halcyonpainfree.com/"
 RedirectMatch 301 "^/for\-patients/?$" "https://halcyonpainfree.com/#jr"

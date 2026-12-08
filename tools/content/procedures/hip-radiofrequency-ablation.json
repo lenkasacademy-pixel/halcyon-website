@@ -1,0 +1,124 @@
+{
+  "slug": "hip-radiofrequency-ablation",
+  "name": "Hip Radiofrequency Ablation",
+  "parent": "radiofrequency-ablations",
+  "title": "Hip Radiofrequency Ablation for Hip Pain in Hyderabad | Halcyon",
+  "meta_description": "Hip radiofrequency ablation for chronic hip arthritis pain at Halcyon, Kukatpally, Hyderabad. Image-guided, after a diagnostic block, as day care without surgery.",
+  "h1": "Hip radiofrequency ablation for hip pain",
+  "summary": "Hip radiofrequency ablation reduces long-standing hip joint pain by treating the small sensory branches of the femoral and obturator nerves that supply the front of the hip joint. At Halcyon in Kukatpally, Hyderabad, it is considered for selected patients after a diagnostic block confirms the source, under local anaesthetic as day care.",
+  "quick_facts": [
+    {
+      "label": "Treats",
+      "value": "Chronic hip joint pain, often arthritis"
+    },
+    {
+      "label": "Target",
+      "value": "Sensory branches of the femoral and obturator nerves"
+    },
+    {
+      "label": "First step",
+      "value": "Diagnostic hip nerve block"
+    },
+    {
+      "label": "Anaesthesia",
+      "value": "Local anaesthetic; you stay awake"
+    },
+    {
+      "label": "Hospital stay",
+      "value": "Day care, home the same day"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What is hip radiofrequency ablation?",
+      "paragraphs": [
+        "Hip radiofrequency ablation is a non-surgical procedure that interrupts the small sensory nerve branches carrying pain from the hip joint. Under image guidance, a probe delivers a controlled current to the articular branches of the femoral and obturator nerves at the front of the hip.",
+        "These branches report pain from the joint; the main nerves that power the thigh muscles are not the target."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "When it is considered",
+      "paragraphs": [
+        "It is usually considered for hip pain lasting several months that has not settled with medicines, physiotherapy and injections, particularly when hip replacement is not wanted, must be delayed, or is not advised because of other health problems. It may also be considered for pain that persists after hip replacement once other causes are excluded.",
+        "Hip pain is often confused with pain from the lower back, the sacroiliac joint or the tendons on the outside of the hip. Finding the real source comes first, which is why the examination, the scan and a diagnostic block are essential."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "The procedure, step by step",
+      "paragraphs": [],
+      "bullets": [
+        "Consultation, examination and diagnostic ultrasound, read with any X-ray or MRI you bring.",
+        "A diagnostic hip nerve block to confirm the source.",
+        "On the treatment day, the skin is numbed with local anaesthetic; you stay awake.",
+        "Under image guidance, the needle is positioned beside each target nerve branch at the front of the hip and its position is checked.",
+        "A controlled radiofrequency current is applied, one nerve at a time.",
+        "You rest briefly, receive aftercare advice and a review date, and go home the same day."
+      ]
+    },
+    {
+      "h2": "What the research shows",
+      "paragraphs": [
+        "Reviews of hip radiofrequency ablation report reductions in pain for many patients with hip arthritis, but most studies are small and the evidence is less mature than for the knee. It is therefore offered as one option for selected patients, with a realistic discussion of what it can and cannot do."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Recovery and aftercare",
+      "paragraphs": [
+        "Most people walk out and manage light activity the same day. Soreness in the groin for a few days is common. A strengthening programme afterwards helps you make use of the easier movement. If the pain returns as the nerves recover, the procedure can often be repeated after review."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Safety and side effects",
+      "paragraphs": [
+        "Usual effects are soreness, bruising and, sometimes, a patch of numbness or altered sensation on the front of the thigh. Less often there can be temporary nerve irritation or thigh weakness, and, rarely, infection or bleeding. Image guidance keeps the needle away from the main blood vessels at the front of the hip.",
+        "Tell the team about blood thinners or diabetes when you book, and do not stop any medicine on your own. Seek urgent care for fever, spreading redness, new weakness or pain that is rapidly getting worse."
+      ],
+      "bullets": []
+    }
+  ],
+  "conditions": [
+    "the-best-hip-pain-treatment-in-hyderabad"
+  ],
+  "related": [
+    "sacroiliac-joint-radiofrequency-ablation",
+    "lumbar-facet-radiofrequency-ablation",
+    "radiofrequency-ablations"
+  ],
+  "faqs": [
+    {
+      "q": "Can hip radiofrequency ablation help me avoid hip replacement?",
+      "a": "It can reduce pain without surgery, and for some people that means putting a replacement off or managing when surgery is not advised. It does not repair the joint, and if a replacement is the better answer for your hip, you will be told plainly."
+    },
+    {
+      "q": "How do you know the pain is coming from the hip joint?",
+      "a": "Through the history, an examination, diagnostic ultrasound and your X-ray or MRI, and finally a diagnostic block of the hip's sensory nerves. If the block clearly eases your usual pain, the hip joint nerves are carrying it."
+    },
+    {
+      "q": "Will hip radiofrequency make my leg weak?",
+      "a": "The treatment targets small sensory branches, not the main nerves to the thigh muscles. Temporary weakness or numbness on the front of the thigh can occur and usually settles. Report any new weakness to the team straight away."
+    }
+  ],
+  "references": [
+    {
+      "text": "Pressler MP, et al. Radiofrequency ablation of the hip: a review. Ann Palliat Med. 2024;13(4):927-937."
+    }
+  ],
+  "schema": {
+    "alternate_names": [
+      "Hip RFA",
+      "Hip joint radiofrequency ablation",
+      "Hip denervation"
+    ],
+    "procedure_type": "Percutaneous",
+    "body_locations": [
+      "Hip"
+    ],
+    "how_performed": "Under image guidance and local anaesthetic, a radiofrequency probe is placed beside the articular branches of the femoral and obturator nerves, after a diagnostic block, and a controlled current interrupts their pain signal.",
+    "preparation": "A diagnostic block must first confirm the source; bring recent scan reports and a medicine list, and tell the team about blood thinners without stopping them on your own.",
+    "followup": "You go home the same day with aftercare advice, an exercise programme and a review date."
+  }
+}

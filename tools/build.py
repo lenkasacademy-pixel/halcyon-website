@@ -35,7 +35,7 @@ SITE = {
     'email': 'info@halcyonpainfree.com',
     'street': '3rd Floor, KKR Commercial Complex, Kukatpally Y Junction, Moosapet Road',
     'area': 'Kukatpally', 'city': 'Hyderabad', 'region': 'Telangana', 'region_code': 'IN-TG',
-    'postal': '500072', 'country': 'IN',
+    'postal': '500018', 'country': 'IN',
     'lat': 17.4753729, 'lng': 78.4230858,  # the Google Business Profile pin
     'map': 'https://maps.google.com/?cid=14254788734567695869',
     'landmark': 'Above the Max showroom at Kukatpally Y Junction, on Moosapet Road — a few minutes from the KPHB and Moosapet metro stations.',
@@ -118,6 +118,11 @@ def load(kind):
 CONDITIONS = load('conditions')
 TREATMENTS = load('treatments')
 DOCTORS = load('doctors')
+# Procedure landing pages (Dr Kiran's SEO brief, Dec 2026). They render exactly like the
+# treatment pages and are merged into TREATMENTS so links, cards and schema all work;
+# 'parent' places each under its pathway in the breadcrumb and on the pathway's page.
+PROCEDURES = load('procedures')
+TREATMENTS.update(PROCEDURES)
 
 # display order on hubs and in llms.txt — the order the site already uses
 COND_ORDER = ['knee-pain-treatment', 'low-back-pain-treatment', 'neck-pain-treatment', 'shoulder-pain', 'frozen-shoulder-treatment',
@@ -127,7 +132,20 @@ COND_ORDER = ['knee-pain-treatment', 'low-back-pain-treatment', 'neck-pain-treat
               'cervical-spondylosis-treatment']
 TREAT_ORDER = ['regenerative-medicine', 'radiofrequency-ablations', 'prolotherapy',
                'non-surgical-nerve-hydrodissection-nerve-blocks']
+PROC_ORDER = ['coolief-cooled-radiofrequency-ablation-hyderabad', 'genicular-nerve-radiofrequency-ablation-knee-pain',
+              'shoulder-radiofrequency-ablation', 'hip-radiofrequency-ablation', 'lumbar-facet-radiofrequency-ablation',
+              'cervical-facet-radiofrequency-ablation', 'sacroiliac-joint-radiofrequency-ablation',
+              'pulsed-radiofrequency-treatment', 'trigeminal-neuralgia-radiofrequency-treatment',
+              'frozen-shoulder-hydrodilatation', 'ultrasound-guided-nerve-hydrodissection']
+assert sorted(PROC_ORDER) == sorted(PROCEDURES), 'PROC_ORDER and tools/content/procedures/ disagree'
+ALL_TREAT = TREAT_ORDER + PROC_ORDER
 DOC_ORDER = ['dr-d-pallavi-profile', 'dr-pss-kiran-profile']
+
+DOC_SPECIALTY = {'dr-d-pallavi-profile': ['Anesthesia', 'Musculoskeletal'],
+                 'dr-pss-kiran-profile': ['Radiography', 'Musculoskeletal']}
+
+def children_of(slug):
+    return [s for s in PROC_ORDER if PROCEDURES[s].get('parent') == slug]
 
 # anchor ids the hub pages already use -> topic page slugs
 COND_ANCHOR = {'knee-pain': 'knee-pain-treatment', 'low-back-pain': 'low-back-pain-treatment',
@@ -157,10 +175,32 @@ IMG = {  # topic -> photograph already on the site
     'radiofrequency-ablations': 'genicular-nerve-radiofrequency-ablation-knee-diagram.webp',
     'prolotherapy': 'prolotherapy-injection-knee.webp',
     'non-surgical-nerve-hydrodissection-nerve-blocks': 'nerve-hydrodissection-hand-nerve-pain.webp',
+    'coolief-cooled-radiofrequency-ablation-hyderabad': 'older-man-knee-pain.webp',
+    'genicular-nerve-radiofrequency-ablation-knee-pain': 'genicular-nerve-radiofrequency-ablation-knee-diagram.webp',
+    'shoulder-radiofrequency-ablation': 'shoulder-examination-pain-consultant.webp',
+    'hip-radiofrequency-ablation': 'hip-pain-treatment-hyderabad.webp',
+    'lumbar-facet-radiofrequency-ablation': 'low-back-pain-treatment-hyderabad.webp',
+    'cervical-facet-radiofrequency-ablation': 'neck-pain-treatment-hyderabad.webp',
+    'sacroiliac-joint-radiofrequency-ablation': 'sciatica-treatment-hyderabad.webp',
+    'pulsed-radiofrequency-treatment': 'slipped-disc-treatment-hyderabad.webp',
+    'trigeminal-neuralgia-radiofrequency-treatment': 'trigeminal-neuralgia-treatment-hyderabad.webp',
+    'frozen-shoulder-hydrodilatation': 'shoulder-pain-treatment-hyderabad.webp',
+    'ultrasound-guided-nerve-hydrodissection': 'elbow-hand-wrist-pain-treatment-hyderabad.webp',
     'dr-d-pallavi-profile': 'dr-dasyam-pallavi-pain-specialist-hyderabad.webp',
     'dr-pss-kiran-profile': 'dr-pss-kiran-pain-specialist-hyderabad.webp',
 }
 IMG_ALT = {
+    'coolief-cooled-radiofrequency-ablation-hyderabad': 'An older man holding a painful knee, the kind of long-standing knee pain COOLIEF is used for',
+    'genicular-nerve-radiofrequency-ablation-knee-pain': 'Diagram of the genicular nerves around the knee treated by radiofrequency ablation',
+    'shoulder-radiofrequency-ablation': 'A pain consultant examining a patient\'s shoulder',
+    'hip-radiofrequency-ablation': 'A person holding a painful hip',
+    'lumbar-facet-radiofrequency-ablation': 'A person holding the lower back, where facet joint pain is felt',
+    'cervical-facet-radiofrequency-ablation': 'A person holding the back of the neck, where facet joint pain is felt',
+    'sacroiliac-joint-radiofrequency-ablation': 'A person holding the low back and buttock, where sacroiliac joint pain is felt',
+    'pulsed-radiofrequency-treatment': 'A person with back pain spreading from a spinal nerve',
+    'trigeminal-neuralgia-radiofrequency-treatment': 'A person holding one side of the face, as in trigeminal neuralgia',
+    'frozen-shoulder-hydrodilatation': 'A person holding a stiff, painful shoulder',
+    'ultrasound-guided-nerve-hydrodissection': 'A person holding a painful wrist and hand, as in carpal tunnel syndrome',
     'regenerative-medicine': 'A growth factor concentrate injection being prepared',
     'radiofrequency-ablations': 'Diagram of genicular nerve radiofrequency ablation at the knee',
     'prolotherapy': 'A prolotherapy injection being placed at the knee',
@@ -173,7 +213,7 @@ HOME_FAQ = [  # the assistant's approved answers, shown on the page so they can 
     ('How do I book an appointment at Halcyon?',
      'Call +91 77880 91092 or +91 95536 04226 and the team will find you a slot. Bring any recent X-ray, MRI or ultrasound reports — they often save a second visit. You can also send them on WhatsApp before you come in.'),
     ('Where is Halcyon Pain Management Centre?',
-     '3rd Floor, KKR Commercial Complex, at Kukatpally Y Junction on Moosapet Road, Hyderabad 500072 — above the Max showroom. It is a few minutes from the KPHB and Moosapet metro stations.'),
+     '3rd Floor, KKR Commercial Complex, at Kukatpally Y Junction on Moosapet Road, Hyderabad 500018 — above the Max showroom. It is a few minutes from the KPHB and Moosapet metro stations.'),
     ('What are the clinic timings?',
      'Monday to Saturday, 9 am to 6 pm; closed on Sunday. Appointments are spaced so the wait is short — call +91 77880 91092 for today’s slots.'),
     ('What happens on the day of my visit?',
@@ -260,11 +300,11 @@ def reg():
         k.setdefault('priority', '0.7')
         P.append(k)
     add(path='', file='index.html', kind='home', priority='1.0',
-        title='Pain Management Centre in Kukatpally, Hyderabad | Halcyon',
-        desc='Pain specialists in Kukatpally, Hyderabad treating knee, back, neck, shoulder and nerve pain without surgery. Same-day ultrasound, day care. Call 77880 91092.')
+        title='Pain Management Clinic in Hyderabad | Halcyon, Kukatpally',
+        desc='Specialized pain management in Kukatpally, Hyderabad. Non-surgical, image-guided treatments for knee, shoulder, back and nerve pain, including COOLIEF cooled RF ablation.')
     add(path='services/', file='services/index.html', kind='hub-services', priority='0.9',
         title='Non-Surgical Pain Treatments in Hyderabad | Halcyon',
-        desc='Regenerative medicine, cooled radiofrequency ablation, prolotherapy and nerve hydrodissection — image-guided, day-care pain treatments in Kukatpally, Hyderabad.',
+        desc='COOLIEF and radiofrequency ablation, hydrodilatation, nerve hydrodissection, regenerative medicine and prolotherapy: image-guided day-care pain treatment, Hyderabad.',
         crumbs=[('Treatments', 'services/')])
     add(path='pain-conditions/', file='pain-conditions/index.html', kind='hub-conditions', priority='0.9',
         title='Pain Conditions Treated in Hyderabad | Halcyon',
@@ -280,7 +320,7 @@ def reg():
         crumbs=[('About Us', 'about-us/')])
     add(path='contact/', file='contact/index.html', kind='contact', priority='0.8',
         title='Contact & Directions — Halcyon Pain Clinic, Kukatpally',
-        desc='Halcyon Pain Management Centre, 3rd Floor, KKR Commercial Complex, Kukatpally Y Junction, Hyderabad 500072. Open Mon–Sat, 9 am–6 pm. Call +91 77880 91092.',
+        desc='Halcyon Pain Management Centre, 3rd Floor, KKR Commercial Complex, Kukatpally Y Junction, Hyderabad 500018. Open Mon–Sat, 9 am–6 pm. Call +91 77880 91092.',
         crumbs=[('Contact', 'contact/')])
     add(path='privacy-policy/', file='privacy-policy/index.html', kind='privacy', priority='0.2',
         title='Privacy Policy | Halcyon Pain Management Centre',
@@ -296,6 +336,11 @@ def reg():
         add(path=s + '/', file=s + '/index.html', kind='treatment', data=d, priority='0.9',
             title=d['title'], desc=d['meta_description'], image='assets/og/%s.jpg' % s,
             crumbs=[('Treatments', 'services/'), (d['name'], s + '/')])
+    for s in PROC_ORDER:
+        d = TREATMENTS[s]; par = d.get('parent')
+        add(path=s + '/', file=s + '/index.html', kind='treatment', data=d, priority='0.9',
+            title=d['title'], desc=d['meta_description'], image='assets/og/%s.jpg' % s,
+            crumbs=[('Treatments', 'services/')] + ([(TREATMENTS[par]['name'], par + '/')] if par else []) + [(d['name'], s + '/')])
     for s in DOC_ORDER:
         d = DOCTORS[s]
         add(path=s + '/', file=s + '/index.html', kind='doctor', data=d, priority='0.8',
@@ -351,9 +396,9 @@ def clinic_node():
                       [{'@type': 'Place', 'name': a + ', Hyderabad'} for a in SITE['area_served'][1:]],
         'contactPoint': {'@type': 'ContactPoint', 'telephone': SITE['tel_schema'], 'contactType': 'appointments',
                          'areaServed': 'IN'},
-        'availableService': [{'@id': treat_id(s)} for s in TREAT_ORDER],
+        'availableService': [{'@id': treat_id(s)} for s in ALL_TREAT],
         'employee': [{'@id': doctor_id(s)} for s in DOC_ORDER],
-        'knowsAbout': [CONDITIONS[s]['name'] for s in COND_ORDER] + [TREATMENTS[s]['name'] for s in TREAT_ORDER],
+        'knowsAbout': [CONDITIONS[s]['name'] for s in COND_ORDER] + [TREATMENTS[s]['name'] for s in ALL_TREAT],
         'sameAs': SITE['same_as'],
     }
 
@@ -363,8 +408,12 @@ def website_node():
 
 def doctor_node(slug, full=False):
     d = DOCTORS[slug]
-    n = {'@type': 'Person', '@id': doctor_id(slug), 'name': d['name'], 'honorificPrefix': 'Dr.',
-         'jobTitle': d['role'], 'worksFor': {'@id': ORG}, 'url': U + slug + '/',
+    # Person for the profile; IndividualPhysician (schema.org's type for a single doctor)
+    # adds the medical properties search engines read: specialty and where they practise.
+    n = {'@type': ['Person', 'IndividualPhysician'], '@id': doctor_id(slug), 'name': d['name'], 'honorificPrefix': 'Dr.',
+         'jobTitle': d['role'], 'worksFor': {'@id': ORG}, 'practicesAt': {'@id': ORG}, 'url': U + slug + '/',
+         'medicalSpecialty': DOC_SPECIALTY.get(slug, ['Musculoskeletal']),
+         'address': address(), 'telephone': SITE['tel_schema'],
          'image': U + 'assets/img/' + IMG[slug], 'description': d['summary'],
          'knowsAbout': d.get('knows_about', []) + [CONDITIONS[c]['name'] for c in d['conditions'] if c in CONDITIONS],
          'hasCredential': [
@@ -399,6 +448,12 @@ def condition_node(slug):
          'cause': [{'@type': 'MedicalCause', 'name': s} for s in sc.get('causes', [])],
          'possibleTreatment': [{'@id': treat_id(t)} for t in d.get('treatments', [])] +
                               [{'@type': 'MedicalTherapy', 'name': t} for t in sc.get('possible_treatments', [])]}
+    return n
+
+def citation_node(r):
+    n = {'@type': 'ScholarlyArticle', 'name': r['text']}
+    if r.get('doi'):
+        n['url'] = 'https://doi.org/' + r['doi']
     return n
 
 def faq_node(url, faqs):
@@ -451,10 +506,10 @@ def graph(p):
         nodes += [condition_node(s) for s in COND_ORDER]
         nodes.append(item_list(url, [(CONDITIONS[s]['name'], s) for s in COND_ORDER]))
     elif k == 'hub-services':
-        page['about'] = [{'@id': treat_id(s)} for s in TREAT_ORDER]
-        page['hasPart'] = [{'@id': U + s + '/#webpage'} for s in TREAT_ORDER]
-        nodes += [treatment_node(s) for s in TREAT_ORDER]
-        nodes.append(item_list(url, [(TREATMENTS[s]['name'], s) for s in TREAT_ORDER]))
+        page['about'] = [{'@id': treat_id(s)} for s in ALL_TREAT]
+        page['hasPart'] = [{'@id': U + s + '/#webpage'} for s in ALL_TREAT]
+        nodes += [treatment_node(s) for s in ALL_TREAT]
+        nodes.append(item_list(url, [(TREATMENTS[s]['name'], s) for s in ALL_TREAT]))
     elif k == 'hub-doctors':
         page['about'] = [{'@id': doctor_id(s)} for s in DOC_ORDER]
         nodes += [doctor_node(s) for s in DOC_ORDER]
@@ -473,6 +528,12 @@ def graph(p):
         # the conditions link back through MedicalCondition.possibleTreatment on their own pages
         page['mentions'] = [{'@id': cond_id(c)} for c in p['data'].get('conditions', []) if c in CONDITIONS]
         nodes.append(treatment_node(s))
+        kids = children_of(s)
+        if kids:
+            page['significantLink'] = [U + c + '/' for c in kids]
+        refs = p['data'].get('references', [])
+        if refs:
+            page['citation'] = [citation_node(r) for r in refs]
     elif k == 'doctor':
         s = p['data']['slug']
         page['about'] = {'@id': doctor_id(s)}; page['mainEntity'] = {'@id': doctor_id(s)}
@@ -639,6 +700,9 @@ PG_CSS = r'''
 .tcard img{width:96px; height:96px; object-fit:cover; border-radius:14px}
 .tcard b{display:block; font-family:var(--serif); font-style:italic; font-size:21px; color:var(--rose-800); line-height:1.2}
 .tcard span{display:block; margin-top:6px; font-size:14.5px; line-height:1.5; color:var(--muted)}
+.refs{margin:18px 0 0; padding-left:22px; font-size:14.5px; line-height:1.6; color:var(--charcoal)}
+.refs li{margin:0 0 10px}
+.refs a{color:var(--rose-600); word-break:break-word}
 .chips{margin:20px 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:10px}
 .chips a{display:inline-block; padding:10px 18px; border-radius:999px; font-size:14.5px; font-weight:500;
   background:#fff; border:1px solid var(--stone); color:var(--rose-800);
@@ -734,7 +798,7 @@ def book_card(pre, heading='Book a consultation'):
   <h2 id="book-h">{heading}</h2>
   <p>The examination and the diagnostic ultrasound happen in the same appointment.</p>
   <a class="btn btn--fill" href="tel:{SITE['tel']}">Call {SITE['tel_display']}</a>
-  <p class="alt"><a href="https://wa.me/{SITE['wa']}" target="_blank" rel="noopener">WhatsApp {SITE['tel_display'].replace('+91 ', '')}</a><a href="tel:{SITE['tel2']}">or call {SITE['tel2_display'].replace('+91 ', '')}</a><a href="#" data-assistant="">Ask the assistant</a></p>
+  <p class="alt"><a href="https://wa.me/{SITE['wa']}" target="_blank" rel="noopener">WhatsApp {SITE['tel_display'].replace('+91 ', '')}</a><a href="tel:{SITE['tel2']}">or call {SITE['tel2_display'].replace('+91 ', '')}</a><a href="#" data-assistant="">Ask the assistant</a><a href="{pre}contact/">Directions and timings</a></p>
   <address>{SITE['street']}, {SITE['city']} {SITE['postal']}<br>{SITE['hours_text']}</address>
 </section>'''
 
@@ -876,9 +940,7 @@ INSURANCE_NOTE = ('<p class="ins"><b>Insurance:</b> Some treatments may be eligi
 
 def render_condition(p):
     d = p['data']; pre = prefix(p['path']); s = d['slug']
-    tcards = ''.join(
-        f'<a class="tcard" href="{pre}{t}/"><img src="{pre}assets/img/{IMG[t]}" alt="" width="96" height="96" loading="lazy" decoding="async"><span><b>{esc(TREATMENTS[t]["name"])}</b><span>{esc(TREATMENTS[t]["summary"].split(". ")[0].rstrip(".") + ".")}</span></span></a>'
-        for t in d.get('treatments', []) if t in TREATMENTS)
+    tcards = tcards_html(pre, d.get('treatments', []))
     main = f'''<article class="pg__main">
   <p class="pg__lead">{esc(d['summary'])}</p>
   {INSURANCE_NOTE}
@@ -903,29 +965,54 @@ def render_condition(p):
                   'Book a consultation and the diagnostic ultrasound happens in the same appointment. Bring any recent X-ray, MRI or scan reports you already have.'))
     return shell(p, 'condition', body)
 
+def tcards_html(pre, slugs):
+    return ''.join(
+        f'<a class="tcard" href="{pre}{t}/"><img src="{pre}assets/img/{IMG[t]}" alt="" width="96" height="96" loading="lazy" decoding="async"><span><b>{esc(TREATMENTS[t]["name"])}</b><span>{esc(TREATMENTS[t]["summary"].split(". ")[0].rstrip(".") + ".")}</span></span></a>'
+        for t in slugs if t in TREATMENTS)
+
+def refs_html(refs):
+    if not refs:
+        return ''
+    items = ''.join('<li>%s%s</li>' % (esc(r['text']), (' <a href="https://doi.org/%s" target="_blank" rel="noopener">doi:%s</a>' % (esc(r['doi']), esc(r['doi']))) if r.get('doi') else '')
+                    for r in refs)
+    return ('<section class="pg__block" id="references"><h2>Scientific references</h2>'
+            '<p>Published research this page draws on. Study results are averages across groups of patients; '
+            'what to expect for you is discussed at your consultation.</p>'
+            '<ol class="refs">%s</ol></section>' % items)
+
 def render_treatment(p):
     d = p['data']; pre = prefix(p['path']); s = d['slug']
     chips = ''.join(f'<li><a href="{pre}{c}/">{esc(CONDITIONS[c]["name"])}</a></li>' for c in d.get('conditions', []) if c in CONDITIONS)
+    kids = children_of(s)
+    kids_html = ''
+    if kids:
+        kh = 'Radiofrequency treatments by area' if s == 'radiofrequency-ablations' else 'Procedures in detail'
+        kids_html = (f'<section class="pg__block" id="procedures"><h2>{kh}</h2>'
+                     '<p>Each has its own page: who it suits, the steps, recovery, risks and the research behind it.</p>'
+                     f'<div class="tcards">{tcards_html(pre, kids)}</div></section>')
     main = f'''<article class="pg__main">
   <p class="pg__lead">{esc(d['summary'])}</p>{wide_figure(pre, s)}
   {INSURANCE_NOTE}
   {sections_html(d['sections'])}
+  {kids_html}
   <section class="pg__block" id="conditions"><h2>Conditions it is used for</h2>
     <p>Each links to how that condition is assessed and treated at Halcyon.</p>
     <ul class="chips">{chips}</ul></section>
   {faq_html([(f['q'], f['a']) for f in d['faqs']], 'Questions about ' + d['name'].lower())}
+  {refs_html(d.get('references'))}
 </article>'''
     aside = f'''<aside class="pg__aside">
   {figure(pre, s, IMG_ALT.get(s, d['name']))}
   {facts_card(d['quick_facts'])}
   {doctors_card(pre)}
-  {toc_html(d['sections'], [('conditions', 'Conditions it is used for'), ('faq', 'Common questions')])}
+  {toc_html(d['sections'], ([('procedures', 'Procedures in detail')] if kids else []) + [('conditions', 'Conditions it is used for'), ('faq', 'Common questions')] + ([('references', 'Scientific references')] if d.get('references') else []))}
   {book_card(pre)}
 </aside>'''
     body = (hero(p, 'Treatments', d['h1'],
                  'Image-guided, under local anaesthetic, as day care — and chosen by what the diagnostic scan shows, not from a menu.')
             + f'\n<div class="pg"><div class="pg__grid">{main}{aside}</div></div>\n'
-            + rel_section(pre, 'The other treatments at Halcyon', [r for r in d.get('related', []) if r in TREATMENTS], TREATMENTS)
+            + rel_section(pre, 'Related treatments at Halcyon' if s in PROCEDURES else 'The other treatments at Halcyon',
+                          [r for r in d.get('related', []) if r in TREATMENTS], TREATMENTS)
             + cta(pre, 'The scan decides which one.',
                   'Book a consultation and the diagnostic ultrasound happens in the same appointment. Bring any recent X-ray, MRI or scan reports you already have.'))
     return shell(p, 'treatment', body)
@@ -959,7 +1046,7 @@ def render_doctor(p):
 def render_contact(p):
     pre = prefix(p['path'])
     main = f'''<article class="pg__main">
-  <p class="pg__lead">Halcyon Pain Management Centre is on the 3rd floor of the KKR Commercial Complex at Kukatpally Y Junction, Moosapet Road, Hyderabad 500072 — above the Max showroom, a few minutes from the KPHB and Moosapet metro stations. Call {SITE['tel_display']} to book.</p>
+  <p class="pg__lead">Halcyon Pain Management Centre is on the 3rd floor of the KKR Commercial Complex at Kukatpally Y Junction, Moosapet Road, Hyderabad 500018 — above the Max showroom, a few minutes from the KPHB and Moosapet metro stations. Call {SITE['tel_display']} to book.</p>
   {INSURANCE_NOTE}
   <div class="visit">
     <section class="card" id="address"><h2>Address</h2>
@@ -1032,6 +1119,44 @@ HOME_FAQ_CSS = '''
 .hfaq details p{margin:0; padding:0 50px 24px 2px; color:var(--charcoal); line-height:1.72}
 '''
 
+PROCS_CSS = '''
+.hproc{background:var(--cream); padding:clamp(56px,9vh,104px) var(--gut) 0}
+.hproc--alt{padding-bottom:clamp(56px,9vh,104px)}
+.hproc__inner{max-width:1080px; margin:0 auto}
+.hproc__head{margin:0; text-align:center; font-family:var(--serif); font-style:italic; font-weight:700;
+  font-size:clamp(28px,3.2vw,44px); line-height:1.1; letter-spacing:-.012em; color:var(--rose-800)}
+.hproc__sub{margin:14px auto 0; max-width:620px; text-align:center; color:var(--muted)}
+.hproc__grid{margin:clamp(26px,4vh,40px) 0 0; display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.hproc__group{background:#fff; border:1px solid var(--stone); border-radius:22px; padding:24px 26px}
+.hproc__group h3{margin:0; font-family:var(--serif); font-style:italic; font-size:22px; color:var(--rose-800)}
+.hproc__group ul{margin:14px 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:9px}
+.hproc__group a{display:inline-block; padding:9px 16px; border-radius:999px; font-size:14.5px; font-weight:500;
+  color:var(--rose-800); border:1px solid var(--rose-200); transition:border-color .3s, background .3s}
+.hproc__group a:hover{border-color:var(--rose-400); background:var(--rose-50)}
+@media (pointer:coarse), (max-width:760px){ .hproc__group a{padding:11px 16px} }
+'''
+
+PROC_GROUPS = [
+    ('Radiofrequency treatments', ['radiofrequency-ablations'] + children_of('radiofrequency-ablations')),
+    ('Joint and nerve injections', ['frozen-shoulder-hydrodilatation', 'ultrasound-guided-nerve-hydrodissection',
+                                    'non-surgical-nerve-hydrodissection-nerve-blocks', 'regenerative-medicine', 'prolotherapy']),
+]
+assert set(PROC_ORDER) <= {x for _, g in PROC_GROUPS for x in g}, 'a procedure page is missing from PROC_GROUPS'
+
+def procs_html(pre, alt=False):
+    groups = ''.join('<div class="hproc__group"><h3>%s</h3><ul>%s</ul></div>' % (
+        esc(h), ''.join('<li><a href="%s%s/">%s</a></li>' % (pre, t, esc(TREATMENTS[t]['name'])) for t in g)) for h, g in PROC_GROUPS)
+    return ('<!-- procs:start — generated by tools/build.py -->\n<section class="hproc%s" id="all-procedures" aria-labelledby="hproc-h">'
+            '<div class="hproc__inner"><h2 class="hproc__head" id="hproc-h">Every procedure, in detail</h2>'
+            '<p class="hproc__sub">What each one is, who it suits, the steps, recovery and the research behind it.</p>'
+            '<div class="hproc__grid">%s</div></div></section>\n<!-- procs:end -->\n') % (' hproc--alt' if alt else '', groups)
+
+def put_procs(s, block, before):
+    if '<!-- procs:start' in s:
+        return re.sub(r'<!-- procs:start.*?<!-- procs:end -->\n', lambda m: block, s, count=1, flags=re.S)
+    assert before in s, before
+    return s.replace(before, block + before, 1)
+
 def home_faq_html():
     items = ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in HOME_FAQ)
     return ('<!-- faq:start — generated by tools/build.py -->\n<section class="hfaq" id="faq" aria-labelledby="hfaq-h">'
@@ -1089,6 +1214,7 @@ def upgrade_home(s):
         q = m.group(1).replace("\\'", "'"); n = m.group(2).replace("\\'", "'")
         s = s.replace('<blockquote id="tmQuote"></blockquote>', '<blockquote id="tmQuote">%s</blockquote>' % esc(q), 1)
         s = s.replace('<b id="tmName"></b>', '<b id="tmName">%s</b>' % esc(n), 1)
+    s = put_procs(s, procs_html('', alt=False), '<!-- faq:start')
     # visible FAQ, just above the footer
     block = home_faq_html()
     if '<!-- faq:start' in s:
@@ -1115,7 +1241,7 @@ def upgrade_services_hub(s):
                    lambda m: m.group(0) if 'tx__more' in s[m.end():m.end()+200] else
                    m.group(1) + '\n      <a class="tx__more" href="../%s/">Read the full guide to %s %s</a>' % (slug, esc(name.lower()), ARROW),
                    s, count=1, flags=re.S)
-    return s
+    return put_procs(s, procs_html('../', alt=True), '<section class="cta" id="book">')
 
 def upgrade_doctors_hub(s):
     for anchor, slug, short in [('pallavi', 'dr-d-pallavi-profile', 'Dr. Pallavi'), ('kiran', 'dr-pss-kiran-profile', 'Dr. Kiran')]:
@@ -1127,7 +1253,7 @@ def upgrade_doctors_hub(s):
 
 UPGRADE = {'home': upgrade_home, 'hub-conditions': upgrade_conditions_hub, 'hub-services': upgrade_services_hub,
            'hub-doctors': upgrade_doctors_hub}
-EXTRA_CSS = {'home': HUB_CSS + HOME_FAQ_CSS, 'hub-conditions': HUB_CSS, 'hub-services': HUB_CSS}
+EXTRA_CSS = {'home': HUB_CSS + HOME_FAQ_CSS + PROCS_CSS, 'hub-conditions': HUB_CSS, 'hub-services': HUB_CSS + PROCS_CSS}
 
 MOBILE_NAV_CSS = r"""
 /* ---------------------------------------------------------------- menu ----
@@ -1213,7 +1339,7 @@ REDIRECTS = {
     'recognition-and-treatment-of-arthritis/': 'knee-pain-treatment/',
     'the-ultimate-guide-to-recognizing-and-treating-arthritis-symptoms/': 'knee-pain-treatment/',
     'natural-home-remedies-to-relieve-knee-pain-fast/': 'knee-pain-treatment/',
-    'break-through-pain-with-cooled-radiofrequency/': 'radiofrequency-ablations/',
+    'break-through-pain-with-cooled-radiofrequency/': 'coolief-cooled-radiofrequency-ablation-hyderabad/',
 }
 
 def write_htaccess():
@@ -1394,6 +1520,7 @@ Sitemap: {U}sitemap.xml
             '- Costs are given at consultation, before anything is booked.', '',
             '## Pain conditions treated', ''] + [line(BY_PATH[s + '/']) for s in COND_ORDER] + [
             '', '## Treatments', ''] + [line(BY_PATH[s + '/']) for s in TREAT_ORDER] + [
+            '', '## Procedures', ''] + [line(BY_PATH[s + '/']) for s in PROC_ORDER] + [
             '', '## Doctors', ''] + [line(BY_PATH[s + '/']) for s in DOC_ORDER] + [
             '', '## The clinic', ''] + [line(BY_PATH[k]) for k in ('', 'about-us/', 'services/', 'pain-conditions/', 'our-doctors/', 'contact/')] + [
             '', '## Optional', '', line(BY_PATH['privacy-policy/']),
@@ -1558,7 +1685,7 @@ def build_assistant_kb():
     for e in entries:
         if e.get('link') and e.get('link') not in topic_for:
             topic_for[e['link']] = e['id']
-    for kind, data, order in (('condition', CONDITIONS, COND_ORDER), ('treatment', TREATMENTS, TREAT_ORDER), ('doctor', DOCTORS, DOC_ORDER)):
+    for kind, data, order in (('condition', CONDITIONS, COND_ORDER), ('treatment', TREATMENTS, ALL_TREAT), ('doctor', DOCTORS, DOC_ORDER)):
         for slug in order:
             d = data[slug]; link = slug + '/'
             if link not in topic_for:     # every page is reachable even if the core file misses it

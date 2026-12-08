@@ -105,7 +105,9 @@
  ],
  "treatments": [
   "non-surgical-nerve-hydrodissection-nerve-blocks",
-  "radiofrequency-ablations"
+  "radiofrequency-ablations",
+  "lumbar-facet-radiofrequency-ablation",
+  "sacroiliac-joint-radiofrequency-ablation"
  ],
  "related": [
   "sciatica",

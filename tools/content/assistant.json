@@ -2634,7 +2634,7 @@
         "capsular distension"
       ],
       "a": "Hydrodilatation places fluid into the shoulder joint under guidance to stretch a capsule that has tightened, as in frozen shoulder. It is usually paired with a suprascapular block and a movement programme, so the range freed up is kept.",
-      "link": "shoulder-pain/",
+      "link": "frozen-shoulder-hydrodilatation/",
       "next": [
         "suprascapular",
         "frozen-shoulder"
@@ -2690,7 +2690,7 @@
         "fda"
       ],
       "a": "COOLIEF is the US FDA-cleared cooled radiofrequency system Halcyon uses for knee pain. Its water-cooled probe treats a larger volume of tissue than standard radiofrequency, so the genicular nerves around the knee can be reached more completely. A diagnostic block confirms them first.",
-      "link": "radiofrequency-ablations/",
+      "link": "coolief-cooled-radiofrequency-ablation-hyderabad/",
       "next": [
         "genicular",
         "knee-oa",
@@ -2715,7 +2715,7 @@
         "gnb"
       ],
       "a": "The genicular nerves carry pain signals from the knee. A genicular nerve block first confirms they are carrying your pain; if it does, COOLIEF cooled radiofrequency of those nerves can interrupt the signal. It treats the nerves, not the joint, so it does not correct deformity.",
-      "link": "knee-pain-treatment/",
+      "link": "genicular-nerve-radiofrequency-ablation-knee-pain/",
       "next": [
         "coolief",
         "knee"
@@ -2762,13 +2762,13 @@
         "pulsed radiofrequency",
         "prf"
       ],
-      "a": "Pulsed radiofrequency is not described on the site. Halcyon's radiofrequency page covers ablation for the knee, neck, low back and trigeminal nerve, after a diagnostic block. Whether a different form suits your case is a question for the consultant; call +91 77880 91092.",
-      "link": "radiofrequency-ablations/",
+      "a": "Yes, in selected cases. Pulsed radiofrequency delivers short bursts of energy that calm how a nerve carries pain without destroying it, and is considered for some sciatica, neck-related arm pain and shoulder pain. Whether it suits you is decided at the consultation; call +91 77880 91092.",
+      "link": "pulsed-radiofrequency-treatment/",
       "next": [
         "rfa",
         "book"
       ],
-      "human": true,
+      "human": false,
       "kind": null
     },
     {

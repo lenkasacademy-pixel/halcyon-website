@@ -1,0 +1,141 @@
+{
+  "slug": "pulsed-radiofrequency-treatment",
+  "name": "Pulsed Radiofrequency Treatment",
+  "parent": "radiofrequency-ablations",
+  "title": "Pulsed Radiofrequency (PRF) Treatment in Hyderabad | Halcyon",
+  "meta_description": "Pulsed radiofrequency (PRF) for nerve pain at Halcyon, Kukatpally, Hyderabad. Non-destructive, image-guided treatment for selected sciatica, neck and shoulder pain.",
+  "h1": "Pulsed radiofrequency treatment for nerve pain",
+  "summary": "Pulsed radiofrequency (PRF) delivers short bursts of radiofrequency energy to a nerve without heating it enough to destroy it, with the aim of calming how it carries pain signals. At Halcyon in Kukatpally, Hyderabad, it is considered for selected nerve-related pain, such as some sciatica, neck-related arm pain and shoulder pain, under image guidance as day care.",
+  "quick_facts": [
+    {
+      "label": "Type",
+      "value": "Non-destructive nerve treatment"
+    },
+    {
+      "label": "Used for",
+      "value": "Selected nerve and joint pain"
+    },
+    {
+      "label": "Guidance",
+      "value": "Image-guided"
+    },
+    {
+      "label": "Anaesthesia",
+      "value": "Local anaesthetic; you stay awake"
+    },
+    {
+      "label": "Hospital stay",
+      "value": "Day care, home the same day"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What is pulsed radiofrequency?",
+      "paragraphs": [
+        "Pulsed radiofrequency is a form of radiofrequency treatment in which the energy is delivered in short pulses with pauses between them, so the tissue around the probe tip stays at a temperature that does not destroy the nerve. Instead of interrupting the nerve, it is thought to change how the nerve processes and passes on pain signals.",
+        "Because the nerve is not destroyed, pulsed radiofrequency can be used on nerves that also carry movement or important sensation, where conventional ablation would not be appropriate."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "When pulsed radiofrequency is considered",
+      "paragraphs": [
+        "It is considered when a specific nerve has been identified as the source of pain and other treatments have not given enough relief. At Halcyon, examples include:"
+      ],
+      "bullets": [
+        "Sciatica or arm pain from an irritated spinal nerve root, applied to the dorsal root ganglion",
+        "Shoulder pain, applied to the suprascapular nerve",
+        "Some nerve pain after injury or surgery, and selected neuralgias",
+        "People in whom ablation is not suitable or who prefer a non-destructive option first"
+      ]
+    },
+    {
+      "h2": "What the research shows",
+      "paragraphs": [
+        "The evidence for pulsed radiofrequency is mixed and depends on where it is used. A sham-controlled randomised trial in people with chronic neck-related arm pain found more people improved at three months with pulsed radiofrequency than with a sham procedure. For other uses, the studies are smaller. It is offered where the evidence and your situation support it, with a realistic discussion of what to expect."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "The procedure, step by step",
+      "paragraphs": [],
+      "bullets": [
+        "Consultation, examination and review of your MRI or other scans to identify the nerve involved.",
+        "Often, a diagnostic or test injection first to confirm the nerve.",
+        "On the treatment day, the skin is numbed with local anaesthetic; you stay awake.",
+        "Under image guidance, the needle is positioned next to the target nerve, and its position is checked with gentle test stimulation.",
+        "Pulsed radiofrequency is applied for a few minutes per nerve.",
+        "You rest briefly, receive aftercare advice and a review date, and go home the same day."
+      ]
+    },
+    {
+      "h2": "Recovery and aftercare",
+      "paragraphs": [
+        "Most people go home within a few hours and can resume light activity the same day. Soreness at the needle site for a few days is common. The effect is usually judged over several weeks. If it helps and the pain returns later, it can often be repeated."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Safety and side effects",
+      "paragraphs": [
+        "Because the nerve is not destroyed, the risk of numbness or weakness is lower than with ablation. Usual effects are soreness and bruising; less often there can be a temporary increase in nerve pain and, rarely, infection or bleeding.",
+        "Tell the team about blood thinners or diabetes when you book, and do not stop any medicine on your own. Seek urgent care for fever, spreading redness, new weakness or pain that is rapidly getting worse."
+      ],
+      "bullets": []
+    }
+  ],
+  "conditions": [
+    "sciatica",
+    "slipped-disc-treatment",
+    "shoulder-pain",
+    "neck-pain-treatment",
+    "cervical-spondylosis-treatment"
+  ],
+  "related": [
+    "shoulder-radiofrequency-ablation",
+    "trigeminal-neuralgia-radiofrequency-treatment",
+    "radiofrequency-ablations"
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between pulsed radiofrequency and radiofrequency ablation?",
+      "a": "Radiofrequency ablation heats a small sensory nerve enough to interrupt it, for longer-lasting relief. Pulsed radiofrequency uses short bursts that keep the temperature lower, so the nerve is not destroyed; it aims to calm how the nerve carries pain. The consultant chooses between them based on the nerve involved and the evidence for your condition."
+    },
+    {
+      "q": "Can pulsed radiofrequency treat sciatica?",
+      "a": "It can be an option for some people with long-standing sciatica from an irritated nerve root that has not settled with other treatment, applied next to the nerve's dorsal root ganglion. Whether it suits you depends on your MRI, your examination and what has already been tried."
+    },
+    {
+      "q": "Is pulsed radiofrequency painful?",
+      "a": "The skin is numbed with local anaesthetic, and most people feel pressure and some tingling during the test stimulation rather than sharp pain. Soreness for a few days afterwards is common."
+    },
+    {
+      "q": "How long does pulsed radiofrequency last?",
+      "a": "It varies widely between people and conditions. Some people get relief for several months, others for less. If it helps and the pain returns, it can often be repeated."
+    }
+  ],
+  "references": [
+    {
+      "text": "Van Zundert J, Patijn J, Kessels A, et al. Pulsed radiofrequency adjacent to the cervical dorsal root ganglion in chronic cervical radicular pain: a double blind sham controlled randomized clinical trial. Pain. 2007;127(1-2):173-182."
+    },
+    {
+      "text": "Chua NH, Vissers KC, Sluijter ME. Pulsed radiofrequency treatment in interventional pain management: mechanisms and potential indications. A review. Acta Neurochir (Wien). 2011;153(4):763-771."
+    }
+  ],
+  "schema": {
+    "alternate_names": [
+      "Pulsed RF",
+      "PRF",
+      "Pulsed radiofrequency neuromodulation"
+    ],
+    "procedure_type": "Percutaneous",
+    "body_locations": [
+      "Spine",
+      "Shoulder",
+      "Peripheral nerves"
+    ],
+    "how_performed": "Under image guidance and local anaesthetic, a probe is placed beside the target nerve and short pulses of radiofrequency energy are delivered at a temperature that does not destroy the nerve.",
+    "preparation": "Bring recent MRI or scan reports and a medicine list, and tell the team about blood thinners or diabetes without stopping any medicine on your own.",
+    "followup": "You go home the same day with aftercare advice and a review date to judge the effect over the following weeks."
+  }
+}

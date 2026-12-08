@@ -99,7 +99,9 @@
   }
  ],
  "treatments": [
-  "regenerative-medicine"
+  "regenerative-medicine",
+  "hip-radiofrequency-ablation",
+  "sacroiliac-joint-radiofrequency-ablation"
  ],
  "related": [
   "low-back-pain-treatment",

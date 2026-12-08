@@ -1,0 +1,142 @@
+{
+  "slug": "shoulder-radiofrequency-ablation",
+  "name": "Shoulder Radiofrequency Ablation",
+  "parent": "radiofrequency-ablations",
+  "title": "Shoulder Radiofrequency Ablation (RFA) in Hyderabad | Halcyon",
+  "meta_description": "Shoulder radiofrequency ablation for chronic shoulder pain at Halcyon, Kukatpally, Hyderabad. Image-guided, after a nerve block confirms the source. Day care.",
+  "h1": "Shoulder radiofrequency ablation in Hyderabad",
+  "summary": "Shoulder radiofrequency ablation reduces long-standing shoulder pain by treating the sensory nerves that supply the shoulder joint, mainly branches of the suprascapular and axillary nerves. At Halcyon in Kukatpally, Hyderabad, it is considered for selected patients after a diagnostic nerve block confirms the source, and it is done under local anaesthetic as day care.",
+  "quick_facts": [
+    {
+      "label": "Treats",
+      "value": "Chronic shoulder joint pain"
+    },
+    {
+      "label": "Target",
+      "value": "Sensory branches supplying the shoulder"
+    },
+    {
+      "label": "First step",
+      "value": "Diagnostic nerve block"
+    },
+    {
+      "label": "Anaesthesia",
+      "value": "Local anaesthetic; you stay awake"
+    },
+    {
+      "label": "Hospital stay",
+      "value": "Day care, home the same day"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "What is shoulder radiofrequency ablation?",
+      "paragraphs": [
+        "Shoulder radiofrequency ablation is a non-surgical procedure in which a fine probe, placed under image guidance, delivers a controlled current to the small sensory nerve branches that carry pain from the shoulder joint. The aim is to reduce pain so that you can move and strengthen the shoulder again.",
+        "The main targets are the articular branches of the suprascapular nerve and, depending on where the pain is felt, branches of the axillary nerve. The muscles that move the shoulder are not the target."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "When it is considered",
+      "paragraphs": [
+        "It is usually considered when shoulder pain has lasted several months and has not settled with medicines, physiotherapy and injections, especially when surgery is not wanted, not advised or has not helped."
+      ],
+      "bullets": [
+        "Shoulder osteoarthritis",
+        "Long-standing rotator cuff problems, including large tears that cannot be repaired",
+        "Persistent pain after shoulder surgery, once other causes are checked",
+        "Chronic shoulder pain in people not fit for surgery"
+      ]
+    },
+    {
+      "h2": "Ablation or pulsed radiofrequency?",
+      "paragraphs": [
+        "Two forms of radiofrequency are used at the shoulder. Ablation interrupts the sensory branches for longer-lasting relief. Pulsed radiofrequency, applied to the suprascapular nerve, does not destroy nerve tissue and is often chosen first, or where preserving all sensation matters more. The consultant explains which suits your shoulder, and why."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "The procedure, step by step",
+      "paragraphs": [],
+      "bullets": [
+        "Consultation, examination and diagnostic ultrasound, read with any X-ray or MRI you bring.",
+        "A diagnostic suprascapular or shoulder nerve block to confirm the source.",
+        "On the treatment day, the skin is numbed with local anaesthetic; you stay awake.",
+        "Under image guidance, the needle is positioned beside each target nerve branch and its position is checked.",
+        "A controlled radiofrequency current is applied, one nerve at a time.",
+        "You rest briefly, receive aftercare advice and a review date, and go home the same day."
+      ]
+    },
+    {
+      "h2": "What the research shows",
+      "paragraphs": [
+        "A 2024 systematic review of radiofrequency treatment for shoulder pain found that most studies reported improvements in pain and function. It also noted that many studies were small and varied in method, so larger trials are still needed. The consultant will give you a realistic expectation for your own shoulder rather than a promise."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Recovery and aftercare",
+      "paragraphs": [
+        "Most people go home within a few hours and use the arm for light tasks the same day. Soreness for a few days is common. The easier movement is best used for a guided exercise programme, which is where much of the lasting benefit comes from.",
+        "If the pain returns as the nerves recover, the procedure can often be repeated after review."
+      ],
+      "bullets": []
+    },
+    {
+      "h2": "Safety and side effects",
+      "paragraphs": [
+        "Usual effects are soreness and bruising at the needle site and, sometimes, a patch of altered sensation. Less often there can be temporary nerve irritation and, rarely, infection or bleeding. Image guidance keeps the needle away from blood vessels and the lung.",
+        "Tell the team about blood thinners or diabetes when you book, and do not stop any medicine on your own. Seek urgent care for fever, spreading redness, new weakness or pain that is rapidly getting worse."
+      ],
+      "bullets": []
+    }
+  ],
+  "conditions": [
+    "shoulder-pain",
+    "frozen-shoulder-treatment"
+  ],
+  "related": [
+    "pulsed-radiofrequency-treatment",
+    "frozen-shoulder-hydrodilatation",
+    "radiofrequency-ablations"
+  ],
+  "faqs": [
+    {
+      "q": "Which nerves are treated in shoulder radiofrequency ablation?",
+      "a": "Mainly the articular branches of the suprascapular nerve, which carry much of the pain from the shoulder joint, and sometimes branches of the axillary nerve. A diagnostic block first checks that these nerves are carrying your pain."
+    },
+    {
+      "q": "Is shoulder radiofrequency an alternative to shoulder replacement?",
+      "a": "It can be an option for people who want to avoid surgery or are not fit for it, because it reduces pain without changing the joint. It does not repair the joint or a torn tendon, and your consultant will tell you plainly if surgery is the better route."
+    },
+    {
+      "q": "Will I be able to use my arm after the procedure?",
+      "a": "Yes. You go home the same day and can use the arm for light tasks. Soreness for a few days is common, and you will be given guidance on when to start or resume your exercise programme."
+    },
+    {
+      "q": "How is shoulder radiofrequency different from a frozen shoulder injection?",
+      "a": "Frozen shoulder is usually treated with a suprascapular nerve block and hydrodilatation to stretch the tight capsule. Radiofrequency is more often used for long-standing arthritis or rotator cuff pain, where the aim is longer-lasting pain relief rather than freeing the capsule."
+    }
+  ],
+  "references": [
+    {
+      "text": "Jain E, et al. Radiofrequency ablation for shoulder pain: an updated systematic review. Ann Palliat Med. 2024;13(4):963-975.",
+      "doi": "10.21037/apm-23-529"
+    }
+  ],
+  "schema": {
+    "alternate_names": [
+      "Shoulder RFA",
+      "Suprascapular nerve radiofrequency ablation",
+      "Shoulder joint radiofrequency"
+    ],
+    "procedure_type": "Percutaneous",
+    "body_locations": [
+      "Shoulder"
+    ],
+    "how_performed": "Under image guidance and local anaesthetic, a radiofrequency probe is placed beside the sensory branches of the suprascapular and, where needed, axillary nerves, after a diagnostic block, and a controlled current interrupts their pain signal.",
+    "preparation": "A diagnostic nerve block must first confirm the source; bring recent scan reports and a medicine list, and tell the team about blood thinners without stopping them on your own.",
+    "followup": "You go home the same day with aftercare advice, an exercise programme and a review date."
+  }
+}
