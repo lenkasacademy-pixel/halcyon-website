@@ -1753,16 +1753,29 @@ def mobile_nav(s, path):
     if i > 0:
         j = s.index('</style>', i)
         s = s[:j] + NAV_A + MOBILE_NAV_CSS + NAV_B + s[j:]
+    s = re.sub(r'\s*<script src="[^"]*assets/js/callgate\.js[^"]*"[^>]*></script>', '', s)
     pre = '../' * path.count('/')
-    return s.replace('</head>',
-                     '  <script src="%sassets/js/nav.js?v=%s" defer></script>\n</head>' % (pre, NAV_V), 1)
+    tags = '  <script src="%sassets/js/nav.js?v=%s" defer></script>\n' % (pre, NAV_V)
+    # The call gate: a name and number before any Call / WhatsApp link (assets/js/callgate.js).
+    # /enquiry/ has its own, longer gate, so it is left out.
+    if path not in CALLGATE_SKIP:
+        tags += ('  <script src="%sassets/js/callgate.js?v=%s" data-intake="%s" data-tel="%s" '
+                 'data-tel-display="%s" data-wa="%s" defer></script>\n'
+                 % (pre, CG_V, esc(SITE.get('capi_endpoint', '')), esc(SITE['tel']),
+                    esc(SITE['tel_display']), esc(SITE['wa'])))
+    return s.replace('</head>', tags + '</head>', 1)
+
+
+CALLGATE_SKIP = {'enquiry/'}
+CG_V = ''
 
 
 # ============================================================================ main
 def main():
-    global NAV_V
+    global NAV_V, CG_V
     import hashlib
     NAV_V = hashlib.sha1(read('assets/js/nav.js').encode()).hexdigest()[:8]
+    CG_V = hashlib.sha1(read('assets/js/callgate.js').encode()).hexdigest()[:8]
     n_kb = build_assistant_kb()
     og_images()
     texts = {}
