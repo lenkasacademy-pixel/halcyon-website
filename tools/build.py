@@ -366,6 +366,9 @@ LANDING_PAGES = [
     ('50knee', 'Knee Pain After 50: Before You Say Yes to Surgery — Halcyon',
      'What to check between painkillers and knee replacement. Same-visit ultrasound and '
      'non-surgical knee pain treatment in Kukatpally, Hyderabad.'),
+    ('sciatica-pain-relief', 'Sciatica Treatment Without Surgery — Halcyon, Hyderabad',
+     'Back pain running down your leg? Disc bulge and sciatica treated with an image-guided '
+     'injection at the irritated nerve, as day care, in Kukatpally, Hyderabad.'),
 ]
 
 PAGES = reg()
