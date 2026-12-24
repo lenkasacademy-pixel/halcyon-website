@@ -356,7 +356,17 @@ def reg():
         title='Knee, Shoulder and Back Pain Treatment — Halcyon, Hyderabad',
         desc='Struggling with knee, shoulder or back pain? Talk to our pain specialists. '
              'Non-surgical, image-guided treatment in Kukatpally, Hyderabad.')
+    # Condition landing pages for paid traffic: same rules as /enquiry/ (noindex, gtm,
+    # no call gate, no nav). Hand-made; one per condition.
+    for slug, title, desc in LANDING_PAGES:
+        add(path=slug + '/', file=slug + '/index.html', kind='noindex', gtm=True, title=title, desc=desc)
     return P
+
+LANDING_PAGES = [
+    ('50knee', 'Knee Pain After 50: Before You Say Yes to Surgery — Halcyon',
+     'What to check between painkillers and knee replacement. Same-visit ultrasound and '
+     'non-surgical knee pain treatment in Kukatpally, Hyderabad.'),
+]
 
 PAGES = reg()
 BY_PATH = {p['path']: p for p in PAGES}
@@ -1766,7 +1776,7 @@ def mobile_nav(s, path):
     return s.replace('</head>', tags + '</head>', 1)
 
 
-CALLGATE_SKIP = {'enquiry/'}
+CALLGATE_SKIP = {'enquiry/'} | {slug + '/' for slug, _, _ in LANDING_PAGES}
 CG_V = ''
 
 
