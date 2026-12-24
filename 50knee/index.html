@@ -603,7 +603,7 @@ document.getElementById('vid').addEventListener('click', function (e) {
   f.setAttribute('allowfullscreen', '');
   f.title = 'Dr. Pallavi about knee treatment';
   d.appendChild(f); this.replaceWith(d);
-  if (window.fbq) { try { fbq('trackSingleCustom', '1517402476875662', 'VideoPlay', { page_type: 'landing_page', creative: 'knee-pain-after-50' }); } catch (err) {} }
+  if (window.fbq) { try { fbq('trackSingleCustom', '1517402476875662', 'VideoPlay', { page_type: 'landing_page' }); } catch (err) {} }
   if (window.dataLayer) { try { window.dataLayer.push({ event: 'VideoPlay', page_type: 'landing_page', creative: 'knee-pain-after-50' }); } catch (err) {} }
 });
 /* Listen: a recorded reading of the page, one file per language, loaded only on tap.
@@ -624,7 +624,7 @@ var listen = (function () {
     var p = a.play(); if (p && p.catch) p.catch(show);
     if (counted) return;
     counted = true;
-    if (window.fbq) { try { fbq('trackSingleCustom', '1517402476875662', 'Listen', { page_type: 'landing_page', creative: 'knee-pain-after-50' }); } catch (err) {} }
+    if (window.fbq) { try { fbq('trackSingleCustom', '1517402476875662', 'Listen', { page_type: 'landing_page' }); } catch (err) {} }
     if (window.dataLayer) { try { window.dataLayer.push({ event: 'Listen', page_type: 'landing_page', creative: 'knee-pain-after-50' }); } catch (err) {} }
   });
   ['play', 'pause', 'ended'].forEach(function (e) { a.addEventListener(e, show); });
@@ -638,12 +638,13 @@ var listen = (function () {
 document.getElementById('vid').addEventListener('click', function () { document.querySelector('#listen audio').pause(); });
 /* No form on this page: a call is the conversion. The one call button stays at the bottom of the screen;
    each tap on it is counted
-   in the page's Meta dataset as the standard Contact event, and in GTM as CallTap. Nothing about the visitor's health is sent. */
+   as CallTap in the page's Meta dataset and in GTM. (Meta blocks the
+   standard Contact and Lead events for this dataset, so those never arrive.) Nothing about the visitor's health is sent. */
 document.addEventListener('click', function (e) {
   var a = e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
   if (!a) return;
   var p = { contact_method: 'call', page_type: 'landing_page', creative: 'knee-pain-after-50' };
-  if (window.fbq) { try { fbq('trackSingle', '1517402476875662', 'Contact', p); } catch (err) {} }
+  if (window.fbq) { try { fbq('trackSingleCustom', '1517402476875662', 'CallTap', { contact_method: 'call', page_type: 'landing_page' }); } catch (err) {} }
   if (window.dataLayer) { try { window.dataLayer.push({ event: 'CallTap', page_type: p.page_type, creative: p.creative }); } catch (err) {} }
 });
 
